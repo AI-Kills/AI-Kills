@@ -17,6 +17,6 @@ I help engineering and product teams put AI into production.
 Python · TypeScript · Go · Vertex AI and Gemini · Azure OpenAI · LangChain and LangGraph · Qdrant, pgvector, Neo4j · Terraform · Docker and Kubernetes · GitHub Actions and Cloud Build
 
 ## Work with me
-Fixed-scope first version in 1–2 weeks after a free 30-minute call, or embedded engineering for teams that need production AI. Open to Upwork and direct contracts.
+Fixed-scope first version in 1–2 weeks after a free 30-minute call, or embedded engineering for teams that need production AI.
 
 [LinkedIn](https://www.linkedin.com/in/%EA%AE%A7i-alfredo-ingraldo-a85913217/) · [ai@aisoft.sh](mailto:ai@aisoft.sh)
