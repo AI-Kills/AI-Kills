@@ -19,4 +19,4 @@ Python · TypeScript · Go · Vertex AI and Gemini · Azure OpenAI · LangChain 
 ## Work with me
 Fixed-scope first version in 1–2 weeks after a free 30-minute call, or embedded engineering for teams that need production AI. Open to Upwork and direct contracts.
 
-[Website](https://aisoft.sh) · [Upwork](https://www.upwork.com/freelancers/~01af0a6b166b4a9953) · [LinkedIn](https://www.linkedin.com/in/%EA%AE%A7i-alfredo-ingraldo-a85913217/) · [ai@aisoft.sh](mailto:ai@aisoft.sh)
+[LinkedIn](https://www.linkedin.com/in/%EA%AE%A7i-alfredo-ingraldo-a85913217/) · [ai@aisoft.sh](mailto:ai@aisoft.sh)
